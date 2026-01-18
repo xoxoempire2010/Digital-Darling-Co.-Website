@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Darling Co.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Quicksand"', 'sans-serif'],
+            },
+            colors: {
+              pastel: {
+                pink: '#ffe4e6', // rose-100
+                pinkDark: '#fda4af', // rose-300
+                lavender: '#f3e8ff', // purple-100
+                lavenderDark: '#d8b4fe', // purple-300
+                mint: '#ccfbf1', // teal-100
+                mintDark: '#5eead4', // teal-300
+                cream: '#fffbeb', // amber-50
+                chocolate: '#4a3b32',
+              }
+            },
+            boxShadow: {
+              'paper': '5px 5px 0px 0px rgba(0,0,0,0.1)',
+              'paper-hover': '8px 8px 0px 0px rgba(0,0,0,0.15)',
+              'tape': '0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #fff1f2; /* rose-50 */
+        background-image: radial-gradient(#fecdd3 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
